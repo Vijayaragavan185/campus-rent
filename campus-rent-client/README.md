@@ -3,7 +3,7 @@
 React frontend for Campus Rent application.
 
 ## Tech Stack
-- React 18
+- React 19
 - Vite
 - Tailwind CSS
 

@@ -67,7 +67,7 @@ This is a monorepo containing:
 - Spring Validation
 
 ### Client
-- React 18
+- React 19
 - Vite
 - Tailwind CSS
 
